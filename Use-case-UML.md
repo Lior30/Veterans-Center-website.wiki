@@ -1,1 +1,1 @@
-[Use Case UML.pdf](https://github.com/user-attachments/files/18811659/Use.Case.UML.pdf)
+<img src="https://github.com/Lior30/Veterans-Center-website/blob/master/Use%20Case%20UML.png?raw=true" width="700"/>
