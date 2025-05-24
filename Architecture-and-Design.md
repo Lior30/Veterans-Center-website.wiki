@@ -37,4 +37,4 @@ Notifications are shown to users based on their type (temporary messages, or per
 If an activity has a flyer, it is displayed to users for a defined duration.
 
 ## Design:
-<img src="https://github.com/Lior30/Veterans-Center-website/blob/master/Design.jpeg?raw=true" width="700"/>
+![Design](https://github.com/user-attachments/assets/3bb514d8-4272-4f46-9d3e-134f5ae1615a)
