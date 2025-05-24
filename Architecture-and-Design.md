@@ -1,6 +1,7 @@
 ## Architecture:
 
-<img src="https://github.com/Lior30/Veterans-Center-website/blob/master/Architecture.png?raw=true" width="700"/>
+![Architecture](https://github.com/user-attachments/assets/42681848-f7a4-4023-b1dc-f3ee1e3eb327)
+
 
 ### Logic Layer Explanation:
 **Prevent double booking:**
