@@ -1,5 +1,5 @@
 
-# README in english:
+### README in english:
 
 [README - English.docx](https://github.com/user-attachments/files/21335144/README.-.English.docx)
 
@@ -9,7 +9,7 @@
 
 # Explainer videos
 
-### Explainer video for the user:
+## Explainer video for the user:
 
 https://drive.google.com/file/d/17jqcR1F2ipCX151dZkDC1ao9GvvonNuc/view?usp=drivesdk
 
